@@ -1,0 +1,148 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Ashish Kumar Jaiswal</title>
+<meta name="claude:search" content="Personal portfolio website of Ashish Kumar Jaiswal, a software developer and technical lead. It shows a summary, the .NET, Angular, AWS, DevOps and GenAI stack, a career timeline, projects, skills, education and contact links. Also a developer resume or profile page.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: intro beside a layered "stack" diagram, then timeline, then contact */
+:root{--bg:#eef1f6;--surface:#ffffff;--ink:#141a2b;--muted:#505a73;--line:#cdd4e2;--accent:#2b4bd8;--on:#ffffff;
+--display:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1422;--surface:#181f31;--ink:#e8ecf6;--muted:#a3adc6;--line:#2d3650;--accent:#8fa4ff;--on:#0f1422;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1422;--surface:#181f31;--ink:#e8ecf6;--muted:#a3adc6;--line:#2d3650;--accent:#8fa4ff;--on:#0f1422;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--body)}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:20px;border-bottom:1px solid var(--line)}
+nav b{font-family:var(--display)}
+nav div{display:flex;flex-wrap:wrap;gap:20px}
+a{color:var(--accent)}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.15;margin:0}
+h1{font-size:clamp(2.5rem,7vw,4.2rem);letter-spacing:-.02em}
+h2{font-size:1.7rem;margin-bottom:24px}
+h3{font-size:1.15rem}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:48px;align-items:center;padding-block:64px}
+.role{color:var(--accent);font-weight:600;margin:16px 0 8px}
+p{margin:0;max-width:62ch;color:var(--muted)}
+.btn{display:inline-block;margin-top:28px;padding:12px 20px;background:var(--accent);color:var(--on);text-decoration:none;font-weight:600;border-radius:4px}
+.stack{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.stack li{background:var(--surface);border:1px solid var(--line);padding:18px 20px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;transition:transform .2s,border-color .2s}
+.stack li:hover{transform:translateX(-6px);border-color:var(--accent)}
+.stack b{font:700 1.5rem var(--display)}
+.stack span{color:var(--muted);font-size:.9rem}
+section{padding-block:56px;border-top:1px solid var(--line)}
+.time{list-style:none;margin:0;padding:0 0 0 24px;border-left:2px solid var(--line);display:grid;gap:36px}
+.time li{position:relative}
+.time li::before{content:"";position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.when{font-size:.9rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);padding:22px;min-width:0}
+.card p{margin-top:8px;font-size:.95rem}
+.card .tech{color:var(--accent);font-size:.85rem;font-weight:600;margin-top:14px}
+.sub{margin:32px 0 8px}
+dl{margin:0;display:grid;gap:14px}
+dt{font-weight:600}dd{margin:0;color:var(--muted)}
+.contact{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:20px}
+code{font:14px ui-monospace,monospace;overflow-wrap:anywhere;user-select:all}
+button{font:600 14px var(--body);padding:8px 14px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:4px;cursor:pointer}
+footer{padding-block:28px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stack li{transition:none}}
+</style>
+
+<div class="wrap">
+<nav><b>AI Engineer</b><div><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+  <div>
+    <h1>Ashish Kumar Jaiswal</h1>
+    <div class="role">Technical Expert, Volkswagen Group Digital Solutions India</div>
+    <p>Software developer and technical lead with 11+ years of experience, working across .NET, Angular, AWS, DevOps and GenAI. Based in Delhi, India.</p>
+    <a class="btn" href="#contact">Get in touch</a>
+  </div>
+  <ul class="stack" id="stack" aria-label="Technology stack">
+    <li><b>Angular</b><span>Front end</span></li>
+    <li><b>.NET</b><span>Back end and APIs</span></li>
+    <li><b>AWS</b><span>Cloud</span></li>
+    <li><b>DevOps</b><span>Build, release and operate</span></li>
+    <li><b>GenAI</b><span>LLM · ML · AI</span></li>
+  </ul>
+</header>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <ol class="time">
+    <li><div class="when">April 2026 to present</div><h3>Technical Expert</h3><p>Volkswagen Group Digital Solutions India</p></li>
+    <li><div class="when">September 2024 to April 2026</div><h3>IT Specialist</h3><p>Volkswagen Group Digital Solutions India</p></li>
+    <li><div class="when">January 2022 to September 2024</div><h3>Technical Lead</h3><p>InfoTech Global India</p></li>
+    <li><div class="when">December 2020 to January 2022</div><h3>Senior Software Developer</h3><p>MyDesq Technology India</p></li>
+    <li><div class="when">July 2019 to December 2020</div><h3>Senior Software Developer</h3><p>Kellton Tech</p></li>
+    <li><div class="when">August 2018 to July 2019</div><h3>Programmer</h3><p>MTech India, Gurugram</p></li>
+    <li><div class="when">June 2017 to July 2018</div><h3>Software Developer</h3><p>Orbitsys Technologies, Gurugram</p></li>
+    <li><div class="when">February 2015 to May 2017</div><h3>Software Developer</h3><p>Brainguru Technologies, Noida</p></li>
+  </ol>
+</section>
+
+<section id="projects">
+  <h2>Selected projects</h2>
+  <div class="grid">
+    <article class="card"><h3>Restaurant AI assistant</h3><p>A multi-agent GenAI system where separate agents handle menu questions, table reservations and orders, coordinated by a supervisor agent.</p><p class="tech">GenAI · LLM · Multi-agent · LangChain</p></article>
+    <article class="card"><h3>Travel agency AI planner</h3><p>A multi-agent GenAI system where separate agents research destinations, compare flights and hotels, and assemble an itinerary, coordinated by a supervisor agent.</p><p class="tech">GenAI · LLM · Multi-agent · LangChain</p></article>
+    <article class="card"><h3>ERP order adapter</h3><p>A middle layer that moves production orders between a central system and site-level systems, on a schedule or on demand, and reports progress back.</p><p class="tech">.NET · SQL Server</p></article>
+    <article class="card"><h3>TCM</h3><p>Technical lead on a cloud application with serverless functions, object storage and a relational database.</p><p class="tech">.NET · Angular · AWS Lambda · S3 · PostgreSQL</p></article>
+    <article class="card"><h3>Sales planning system</h3><p>Sales record management with three-level performance tracking and yearly and monthly growth analysis.</p><p class="tech">Power Apps · Power BI · Power Automate · SQL Server</p></article>
+    <article class="card"><h3>MyAdvisor</h3><p>Enterprise asset management tool tracking hardware and software inventory with financial and contract data.</p><p class="tech">.NET Core · Entity Framework · SQL Server</p></article>
+    <article class="card"><h3>Sales management system</h3><p>Sales and customer relationship management with real-time performance insights.</p><p class="tech">.NET MVC · JavaScript · SQL Server</p></article>
+    <article class="card"><h3>HRMS and employee portal</h3><p>Central employee records, automated HR processes and customisable reporting.</p><p class="tech">.NET · JavaScript · SQL Server</p></article>
+  </div>
+  <p class="sub">Earlier work includes automobile dealership management and CRM, a job portal, lead management, a shopping portal, election campaign management, classifieds and a real estate ERP.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl class="grid">
+    <div><dt>Languages</dt><dd>C#, Python</dd></div>
+    <div><dt>Web</dt><dd>HTML, CSS, JavaScript, jQuery</dd></div>
+    <div><dt>Frameworks</dt><dd>ASP.NET Core, ASP.NET MVC, Web API, Angular, Entity Framework</dd></div>
+    <div><dt>AI and machine learning</dt><dd>AI, Generative AI, LLMs, Machine Learning, Deep Learning, NLP, LangChain, Pandas</dd></div>
+    <div><dt>Databases</dt><dd>SQL Server, MySQL, PostgreSQL</dd></div>
+    <div><dt>Cloud</dt><dd>AWS, Azure</dd></div>
+    <div><dt>DevOps</dt><dd>Docker, Kubernetes, JFrog, GitHub, SVN</dd></div>
+    <div><dt>Data and low-code</dt><dd>Power BI, Tableau, Power Apps, Power Automate</dd></div>
+  </dl>
+</section>
+
+<section id="education">
+  <h2>Education and certification</h2>
+  <dl class="grid">
+    <div><dt>Master of Computer Applications</dt><dd>Guru Gobind Singh Indraprastha University, 2012 to 2015</dd></div>
+    <div><dt>Bachelor of Computer Applications</dt><dd>Jamia Hamdard, 2008 to 2011</dd></div>
+    <div><dt>AWS Certified Solutions Architect – Associate</dt><dd>Amazon Web Services</dd></div>
+    <div><dt>AWS Certified Cloud Practitioner</dt><dd>Amazon Web Services</dd></div>
+  </dl>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email me or connect on LinkedIn.</p>
+  <p class="contact"><code>ashish027jaiswal@gmail.com</code></p>
+  <div class="contact">
+    <a href="https://www.linkedin.com/in/ashish-kr-jaiswal" target="_blank" rel="noopener"><code>linkedin.com/in/ashish-kr-jaiswal</code></a>
+    <button type="button" id="copy">Copy link</button>
+  </div>
+</section>
+
+<footer>Ashish Kumar Jaiswal · Delhi, India</footer>
+</div>
+<script>
+document.getElementById('copy').addEventListener('click',function(){
+  var b=this,u='https://www.linkedin.com/in/ashish-kr-jaiswal';
+  function fail(){var r=document.createRange();r.selectNodeContents(document.querySelector('#contact code'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, press copy'}
+  try{navigator.clipboard.writeText(u).then(function(){b.textContent='Copied'},fail)}catch(e){fail()}
+});
+</script>
+
+</body></html>
